@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="64" viewBox="0 0 830 64" role="img" aria-labelledby="title">
+  <title id="title">A tricycle driving along a road</title>
+  <style>
+    .road { stroke: #557064; stroke-opacity: .55; stroke-width: 2; stroke-dasharray: 14 10; stroke-linecap: round; animation: road 1.2s linear infinite; }
+    .trike { animation: drive 11s linear infinite; }
+    .bob { animation: bob .45s ease-in-out infinite alternate; }
+    .puff { fill: #9db8ac; animation: puff 1.1s ease-out infinite; transform-box: fill-box; transform-origin: center; }
+    .puff.b { animation-delay: .55s; }
+    @keyframes road { to { stroke-dashoffset: -24; } }
+    @keyframes drive { from { transform: translateX(-110px); } to { transform: translateX(860px); } }
+    @keyframes bob { to { transform: translateY(-1.5px); } }
+    @keyframes puff { 0% { opacity: .55; transform: translate(0, 0) scale(.6); } 100% { opacity: 0; transform: translate(-16px, -6px) scale(1.4); } }
+    @media (prefers-reduced-motion: reduce) {
+      .road, .trike, .bob, .puff { animation: none; }
+      .trike { transform: translateX(380px); }
+      .puff { opacity: 0; }
+    }
+  </style>
+  <line class="road" x1="0" y1="55" x2="830" y2="55"/>
+  <g class="trike">
+    <circle class="puff" cx="-4" cy="40" r="3"/>
+    <circle class="puff b" cx="-4" cy="40" r="3"/>
+    <g class="bob">
+      <!-- sidecar cab -->
+      <rect x="0" y="11" width="50" height="7" rx="3" fill="#1d7a5b"/>
+      <rect x="3" y="16" width="44" height="26" rx="6" fill="#3da88c"/>
+      <rect x="9" y="20" width="16" height="10" rx="2.5" fill="#e9f3ee" fill-opacity=".9"/>
+      <rect x="28" y="20" width="13" height="10" rx="2.5" fill="#e9f3ee" fill-opacity=".9"/>
+      <!-- motorcycle -->
+      <path d="M47 36 L66 36 L72 26" fill="none" stroke="#1d7a5b" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M68 22 L76 22" stroke="#557064" stroke-width="3" stroke-linecap="round"/>
+      <rect x="50" y="28" width="12" height="5" rx="2.5" fill="#557064"/>
+    </g>
+    <!-- wheels -->
+    <circle cx="14" cy="47" r="7" fill="#26372f"/><circle cx="14" cy="47" r="2.4" fill="#9db8ac"/>
+    <circle cx="38" cy="47" r="7" fill="#26372f"/><circle cx="38" cy="47" r="2.4" fill="#9db8ac"/>
+    <circle cx="72" cy="47" r="7" fill="#26372f"/><circle cx="72" cy="47" r="2.4" fill="#9db8ac"/>
+  </g>
+</svg>

@@ -1,0 +1,128 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="230" viewBox="0 0 830 230" role="img" aria-labelledby="title desc">
+  <title id="title">Vergel Santiago</title>
+  <desc id="desc">Software engineer building web and mobile apps, with AI in the loop.</desc>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+    .name { font-size: 46px; font-weight: 800; fill: #e9f3ee; letter-spacing: -1.4px; }
+    .path { font-size: 14px; fill: #9db8ac; }
+    .meta { font-size: 13px; fill: #9db8ac; }
+    .prompt { font-size: 20px; fill: #72cc99; font-weight: 700; }
+    .typed { font-size: 20px; fill: #e9f3ee; }
+    .clip, .cur-move { transform-box: fill-box; transform-origin: left center; }
+    .cur { fill: #72cc99; animation: blink 1s infinite step-end; }
+    .glow { animation: drift 9s ease-in-out infinite alternate; transform-origin: 700px 30px; }
+    .live { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
+    @keyframes blink { 50% { opacity: 0; } }
+    @keyframes drift { from { transform: translate(0, 0) scale(1); opacity: .85; } to { transform: translate(-60px, 18px) scale(1.15); opacity: 1; } }
+    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
+    
+  @keyframes t0 {
+    0% { transform: scaleX(0); animation-timing-function: steps(32, end); }
+    12.00% { transform: scaleX(1); }
+    27.33% { transform: scaleX(1); animation-timing-function: steps(32, end); }
+    31.67%, 100% { transform: scaleX(0); }
+  }
+  @keyframes c0 {
+    0% { transform: translateX(0); animation-timing-function: steps(32, end); }
+    12.00% { transform: translateX(384px); }
+    27.33% { transform: translateX(384px); animation-timing-function: steps(32, end); }
+    31.67% { transform: translateX(0); }
+    100% { transform: translateX(0); }
+  }
+  @keyframes v0 {
+    0%, 33.32% { opacity: 1; }
+    33.33%, 100% { opacity: 0; }
+  }
+  .p0 { animation: v0 15s infinite 0s step-end; }
+  .p0 .clip { animation: t0 15s infinite 0s; }
+  .p0 .cur-move { animation: c0 15s infinite 0s; }
+  @keyframes t1 {
+    0% { transform: scaleX(0); animation-timing-function: steps(35, end); }
+    12.00% { transform: scaleX(1); }
+    27.33% { transform: scaleX(1); animation-timing-function: steps(35, end); }
+    31.67%, 100% { transform: scaleX(0); }
+  }
+  @keyframes c1 {
+    0% { transform: translateX(0); animation-timing-function: steps(35, end); }
+    12.00% { transform: translateX(420px); }
+    27.33% { transform: translateX(420px); animation-timing-function: steps(35, end); }
+    31.67% { transform: translateX(0); }
+    100% { transform: translateX(0); }
+  }
+  @keyframes v1 {
+    0%, 33.32% { opacity: 1; }
+    33.33%, 100% { opacity: 0; }
+  }
+  .p1 { animation: v1 15s infinite -10s step-end; }
+  .p1 .clip { animation: t1 15s infinite -10s; }
+  .p1 .cur-move { animation: c1 15s infinite -10s; }
+  @keyframes t2 {
+    0% { transform: scaleX(0); animation-timing-function: steps(28, end); }
+    12.00% { transform: scaleX(1); }
+    27.33% { transform: scaleX(1); animation-timing-function: steps(28, end); }
+    31.67%, 100% { transform: scaleX(0); }
+  }
+  @keyframes c2 {
+    0% { transform: translateX(0); animation-timing-function: steps(28, end); }
+    12.00% { transform: translateX(336px); }
+    27.33% { transform: translateX(336px); animation-timing-function: steps(28, end); }
+    31.67% { transform: translateX(0); }
+    100% { transform: translateX(0); }
+  }
+  @keyframes v2 {
+    0%, 33.32% { opacity: 1; }
+    33.33%, 100% { opacity: 0; }
+  }
+  .p2 { animation: v2 15s infinite -5s step-end; }
+  .p2 .clip { animation: t2 15s infinite -5s; }
+  .p2 .cur-move { animation: c2 15s infinite -5s; }
+    @media (prefers-reduced-motion: reduce) {
+      *, .phrase, .clip, .cur-move, .cur, .glow, .live { animation: none !important; }
+      .p1, .p2 { opacity: 0; }
+      .cur { opacity: 0; }
+    }
+  </style>
+  <defs>
+    <radialGradient id="g" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(700 30) scale(330 220)">
+      <stop offset="0" stop-color="#3da88c" stop-opacity=".45"/>
+      <stop offset="1" stop-color="#3da88c" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1" fill="#e9f3ee" fill-opacity=".07"/>
+    </pattern>
+    <clipPath id="card"><rect width="830" height="230" rx="18"/></clipPath>
+  </defs>
+  <g clip-path="url(#card)">
+    <rect width="830" height="230" fill="#0c1512"/>
+    <rect width="830" height="230" fill="url(#dots)"/>
+    <rect class="glow" x="300" y="-200" width="800" height="500" fill="url(#g)"/>
+  </g>
+  <rect x=".75" y=".75" width="828.5" height="228.5" rx="17.25" fill="none" stroke="#1b2c25" stroke-width="1.5"/>
+
+  <circle class="live" cx="54" cy="45" r="4.5" fill="#72cc99"/>
+  <text x="68" y="50" class="mono path">~/vewnioh</text>
+  <text x="776" y="50" text-anchor="end" class="mono meta">Philippines · GMT+8</text>
+
+  <text x="52" y="112" class="sans name">Vergel Santiago</text>
+
+  <text x="54" y="160" class="mono prompt">&gt;_</text>
+  
+    <clipPath id="clip0"><rect class="clip" x="92" y="136" width="384" height="32"/></clipPath>
+    <g class="phrase p0">
+      <text x="92" y="160" class="mono typed" textLength="384" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip0)">software engineer · web &amp; mobile</text>
+      <g class="cur-move"><rect class="cur" x="94" y="141" width="10" height="24" rx="1.5"/></g>
+    </g>
+    <clipPath id="clip1"><rect class="clip" x="92" y="136" width="420" height="32"/></clipPath>
+    <g class="phrase p1">
+      <text x="92" y="160" class="mono typed" textLength="420" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip1)">shipping Flutter, React &amp; Node apps</text>
+      <g class="cur-move"><rect class="cur" x="94" y="141" width="10" height="24" rx="1.5"/></g>
+    </g>
+    <clipPath id="clip2"><rect class="clip" x="92" y="136" width="336" height="32"/></clipPath>
+    <g class="phrase p2">
+      <text x="92" y="160" class="mono typed" textLength="336" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip2)">building with AI in the loop</text>
+      <g class="cur-move"><rect class="cur" x="94" y="141" width="10" height="24" rx="1.5"/></g>
+    </g>
+
+  <text x="54" y="200" class="mono meta">TypeScript · React · Flutter · Node.js · MongoDB · LLM APIs</text>
+</svg>
