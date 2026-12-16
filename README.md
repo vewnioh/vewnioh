@@ -5,7 +5,7 @@
 <h1 align="left">👋 Hey, I'm Vergel</h1>
 
 <h4 align="left">
-• 💻 Full stack developer at Alphaexplora, aiming to become a software engineer.<br>
+• 💻 Full Stack Intern at Alphaexplora.<br>
 • 🎓 4th year BSIT student at NU Manila.<br>
 • 🛠 I build web and mobile apps end to end: React and Node.js on the web, Flutter on mobile.<br>
 • 🌱 Leveling up on clean code, testing and CI, the stuff that keeps apps from breaking.<br>
@@ -57,13 +57,8 @@
 
 • 🌐 Portfolio: [devergent.vercel.app](https://devergent.vercel.app)<br>
 • 💼 LinkedIn: [in/vergelsantiago](https://www.linkedin.com/in/vergelsantiago/)<br>
-• ✉️ Email: [vergelsantiago0509@gmail.com](mailto:vergelsantiago0509@gmail.com)<br>
-• 💬 Discord: vewnioh
+• ✉️ Email: [vergelsantiago0509@gmail.com](mailto:vergelsantiago0509@gmail.com)
 
 ---
 
-<details>
-<summary>🐞 Click for my favorite kind of bug</summary>
-<br>
-Layout bugs. Spot what looks off, then follow it straight back to the line that caused it.
-</details>
+<img src="assets/dog-run.svg" width="100%" alt="A corgi running across the page." />
