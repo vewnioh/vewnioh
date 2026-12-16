@@ -1,5 +1,3 @@
-<img src="assets/header.svg" width="100%" alt="" />
-
 <div align="left">
   <img src="https://media1.tenor.com/m/3AQDvhSiPpMAAAAC/dog-hacker.gif" alt="A corgi in glasses typing at a computer" height="200" />
 </div>
@@ -64,8 +62,8 @@
 
 ---
 
-<div align="center">
-  <img src="https://streak-stats.demolab.com?user=vewnioh&locale=en&mode=daily&theme=vision-friendly-dark&hide_border=false&border_radius=5" height="150" alt="GitHub contribution streak" />
-</div>
-
-<img src="assets/footer.svg" width="100%" alt="" />
+<details>
+<summary>🐞 Click for my favorite kind of bug</summary>
+<br>
+Layout bugs. Spot what looks off, then follow it straight back to the line that caused it.
+</details>
