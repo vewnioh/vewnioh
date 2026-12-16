@@ -1,128 +1,16 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="830" height="230" viewBox="0 0 830 230" role="img" aria-labelledby="title desc">
-  <title id="title">Vergel Santiago</title>
-  <desc id="desc">Software engineer building web and mobile apps, with AI in the loop.</desc>
+<svg xmlns="http://www.w3.org/2000/svg" width="830" height="140" viewBox="0 0 830 140" role="img" aria-label="Header wave">
   <style>
-    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Noto Sans', Helvetica, Arial, sans-serif; }
-    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
-    .name { font-size: 46px; font-weight: 800; fill: #e9f3ee; letter-spacing: -1.4px; }
-    .path { font-size: 14px; fill: #9db8ac; }
-    .meta { font-size: 13px; fill: #9db8ac; }
-    .prompt { font-size: 20px; fill: #72cc99; font-weight: 700; }
-    .typed { font-size: 20px; fill: #e9f3ee; }
-    .clip, .cur-move { transform-box: fill-box; transform-origin: left center; }
-    .cur { fill: #72cc99; animation: blink 1s infinite step-end; }
-    .glow { animation: drift 9s ease-in-out infinite alternate; transform-origin: 700px 30px; }
-    .live { animation: pulse 2.4s ease-in-out infinite; transform-box: fill-box; transform-origin: center; }
-    @keyframes blink { 50% { opacity: 0; } }
-    @keyframes drift { from { transform: translate(0, 0) scale(1); opacity: .85; } to { transform: translate(-60px, 18px) scale(1.15); opacity: 1; } }
-    @keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .35; } }
-    
-  @keyframes t0 {
-    0% { transform: scaleX(0); animation-timing-function: steps(32, end); }
-    12.00% { transform: scaleX(1); }
-    27.33% { transform: scaleX(1); animation-timing-function: steps(32, end); }
-    31.67%, 100% { transform: scaleX(0); }
-  }
-  @keyframes c0 {
-    0% { transform: translateX(0); animation-timing-function: steps(32, end); }
-    12.00% { transform: translateX(384px); }
-    27.33% { transform: translateX(384px); animation-timing-function: steps(32, end); }
-    31.67% { transform: translateX(0); }
-    100% { transform: translateX(0); }
-  }
-  @keyframes v0 {
-    0%, 33.32% { opacity: 1; }
-    33.33%, 100% { opacity: 0; }
-  }
-  .p0 { animation: v0 15s infinite 0s step-end; }
-  .p0 .clip { animation: t0 15s infinite 0s; }
-  .p0 .cur-move { animation: c0 15s infinite 0s; }
-  @keyframes t1 {
-    0% { transform: scaleX(0); animation-timing-function: steps(35, end); }
-    12.00% { transform: scaleX(1); }
-    27.33% { transform: scaleX(1); animation-timing-function: steps(35, end); }
-    31.67%, 100% { transform: scaleX(0); }
-  }
-  @keyframes c1 {
-    0% { transform: translateX(0); animation-timing-function: steps(35, end); }
-    12.00% { transform: translateX(420px); }
-    27.33% { transform: translateX(420px); animation-timing-function: steps(35, end); }
-    31.67% { transform: translateX(0); }
-    100% { transform: translateX(0); }
-  }
-  @keyframes v1 {
-    0%, 33.32% { opacity: 1; }
-    33.33%, 100% { opacity: 0; }
-  }
-  .p1 { animation: v1 15s infinite -10s step-end; }
-  .p1 .clip { animation: t1 15s infinite -10s; }
-  .p1 .cur-move { animation: c1 15s infinite -10s; }
-  @keyframes t2 {
-    0% { transform: scaleX(0); animation-timing-function: steps(28, end); }
-    12.00% { transform: scaleX(1); }
-    27.33% { transform: scaleX(1); animation-timing-function: steps(28, end); }
-    31.67%, 100% { transform: scaleX(0); }
-  }
-  @keyframes c2 {
-    0% { transform: translateX(0); animation-timing-function: steps(28, end); }
-    12.00% { transform: translateX(336px); }
-    27.33% { transform: translateX(336px); animation-timing-function: steps(28, end); }
-    31.67% { transform: translateX(0); }
-    100% { transform: translateX(0); }
-  }
-  @keyframes v2 {
-    0%, 33.32% { opacity: 1; }
-    33.33%, 100% { opacity: 0; }
-  }
-  .p2 { animation: v2 15s infinite -5s step-end; }
-  .p2 .clip { animation: t2 15s infinite -5s; }
-  .p2 .cur-move { animation: c2 15s infinite -5s; }
-    @media (prefers-reduced-motion: reduce) {
-      *, .phrase, .clip, .cur-move, .cur, .glow, .live { animation: none !important; }
-      .p1, .p2 { opacity: 0; }
-      .cur { opacity: 0; }
-    }
+    .a { animation: drift 14s linear infinite; }
+    .b { animation: drift 22s linear infinite reverse; }
+    @keyframes drift { to { transform: translateX(-830px); } }
+    @media (prefers-reduced-motion: reduce) { .a, .b { animation: none; } }
   </style>
   <defs>
-    <radialGradient id="g" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(700 30) scale(330 220)">
-      <stop offset="0" stop-color="#3da88c" stop-opacity=".45"/>
-      <stop offset="1" stop-color="#3da88c" stop-opacity="0"/>
-    </radialGradient>
-    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#e9f3ee" fill-opacity=".07"/>
-    </pattern>
-    <clipPath id="card"><rect width="830" height="230" rx="18"/></clipPath>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0" stop-color="#6cc3ec"/>
+      <stop offset="1" stop-color="#3f7fd6"/>
+    </linearGradient>
   </defs>
-  <g clip-path="url(#card)">
-    <rect width="830" height="230" fill="#0c1512"/>
-    <rect width="830" height="230" fill="url(#dots)"/>
-    <rect class="glow" x="300" y="-200" width="800" height="500" fill="url(#g)"/>
-  </g>
-  <rect x=".75" y=".75" width="828.5" height="228.5" rx="17.25" fill="none" stroke="#1b2c25" stroke-width="1.5"/>
-
-  <circle class="live" cx="54" cy="45" r="4.5" fill="#72cc99"/>
-  <text x="68" y="50" class="mono path">~/vewnioh</text>
-  <text x="776" y="50" text-anchor="end" class="mono meta">Philippines · GMT+8</text>
-
-  <text x="52" y="112" class="sans name">Vergel Santiago</text>
-
-  <text x="54" y="160" class="mono prompt">&gt;_</text>
-  
-    <clipPath id="clip0"><rect class="clip" x="92" y="136" width="384" height="32"/></clipPath>
-    <g class="phrase p0">
-      <text x="92" y="160" class="mono typed" textLength="384" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip0)">software engineer · web &amp; mobile</text>
-      <g class="cur-move"><rect class="cur" x="94" y="141" width="10" height="24" rx="1.5"/></g>
-    </g>
-    <clipPath id="clip1"><rect class="clip" x="92" y="136" width="420" height="32"/></clipPath>
-    <g class="phrase p1">
-      <text x="92" y="160" class="mono typed" textLength="420" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip1)">shipping Flutter, React &amp; Node apps</text>
-      <g class="cur-move"><rect class="cur" x="94" y="141" width="10" height="24" rx="1.5"/></g>
-    </g>
-    <clipPath id="clip2"><rect class="clip" x="92" y="136" width="336" height="32"/></clipPath>
-    <g class="phrase p2">
-      <text x="92" y="160" class="mono typed" textLength="336" lengthAdjust="spacingAndGlyphs" clip-path="url(#clip2)">building with AI in the loop</text>
-      <g class="cur-move"><rect class="cur" x="94" y="141" width="10" height="24" rx="1.5"/></g>
-    </g>
-
-  <text x="54" y="200" class="mono meta">TypeScript · React · Flutter · Node.js · MongoDB · LLM APIs</text>
+  <path class="b" d="M0 111.0 L5 111.4 L10 111.7 L15 111.9 L20 112.0 L25 112.0 L30 112.0 L35 111.8 L40 111.6 L45 111.3 L50 111.0 L55 110.5 L60 110.0 L65 109.4 L70 108.8 L75 108.1 L80 107.3 L85 106.5 L90 105.7 L95 104.8 L100 103.8 L105 102.8 L110 101.8 L115 100.8 L120 99.7 L125 98.7 L130 97.6 L135 96.6 L140 95.5 L145 94.5 L150 93.5 L155 92.5 L160 91.5 L165 90.6 L170 89.7 L175 88.9 L180 88.1 L185 87.4 L190 86.7 L195 86.1 L200 85.6 L205 85.2 L210 84.8 L215 84.5 L220 84.2 L225 84.1 L230 84.0 L235 84.0 L240 84.1 L245 84.3 L250 84.5 L255 84.8 L260 85.2 L265 85.7 L270 86.3 L275 86.9 L280 87.5 L285 88.3 L290 89.1 L295 89.9 L300 90.8 L305 91.7 L310 92.7 L315 93.7 L320 94.7 L325 95.7 L330 96.8 L335 97.8 L340 98.9 L345 100.0 L350 101.0 L355 102.0 L360 103.0 L365 104.0 L370 104.9 L375 105.8 L380 106.7 L385 107.5 L390 108.3 L395 108.9 L400 109.6 L405 110.1 L410 110.6 L415 111.0 L420 111.4 L425 111.7 L430 111.9 L435 112.0 L440 112.0 L445 112.0 L450 111.8 L455 111.6 L460 111.3 L465 111.0 L470 110.5 L475 110.0 L480 109.4 L485 108.8 L490 108.1 L495 107.3 L500 106.5 L505 105.7 L510 104.8 L515 103.8 L520 102.8 L525 101.8 L530 100.8 L535 99.7 L540 98.7 L545 97.6 L550 96.6 L555 95.5 L560 94.5 L565 93.5 L570 92.5 L575 91.5 L580 90.6 L585 89.7 L590 88.9 L595 88.1 L600 87.4 L605 86.7 L610 86.1 L615 85.6 L620 85.2 L625 84.8 L630 84.5 L635 84.2 L640 84.1 L645 84.0 L650 84.0 L655 84.1 L660 84.3 L665 84.5 L670 84.8 L675 85.2 L680 85.7 L685 86.3 L690 86.9 L695 87.5 L700 88.3 L705 89.1 L710 89.9 L715 90.8 L720 91.7 L725 92.7 L730 93.7 L735 94.7 L740 95.7 L745 96.8 L750 97.8 L755 98.9 L760 100.0 L765 101.0 L770 102.0 L775 103.0 L780 104.0 L785 104.9 L790 105.8 L795 106.7 L800 107.5 L805 108.3 L810 108.9 L815 109.6 L820 110.1 L825 110.6 L830 111.0 L835 111.4 L840 111.7 L845 111.9 L850 112.0 L855 112.0 L860 112.0 L865 111.8 L870 111.6 L875 111.3 L880 111.0 L885 110.5 L890 110.0 L895 109.4 L900 108.8 L905 108.1 L910 107.3 L915 106.5 L920 105.7 L925 104.8 L930 103.8 L935 102.8 L940 101.8 L945 100.8 L950 99.7 L955 98.7 L960 97.6 L965 96.6 L970 95.5 L975 94.5 L980 93.5 L985 92.5 L990 91.5 L995 90.6 L1000 89.7 L1005 88.9 L1010 88.1 L1015 87.4 L1020 86.7 L1025 86.1 L1030 85.6 L1035 85.2 L1040 84.8 L1045 84.5 L1050 84.2 L1055 84.1 L1060 84.0 L1065 84.0 L1070 84.1 L1075 84.3 L1080 84.5 L1085 84.8 L1090 85.2 L1095 85.7 L1100 86.3 L1105 86.9 L1110 87.5 L1115 88.3 L1120 89.1 L1125 89.9 L1130 90.8 L1135 91.7 L1140 92.7 L1145 93.7 L1150 94.7 L1155 95.7 L1160 96.8 L1165 97.8 L1170 98.9 L1175 100.0 L1180 101.0 L1185 102.0 L1190 103.0 L1195 104.0 L1200 104.9 L1205 105.8 L1210 106.7 L1215 107.5 L1220 108.3 L1225 108.9 L1230 109.6 L1235 110.1 L1240 110.6 L1245 111.0 L1250 111.4 L1255 111.7 L1260 111.9 L1265 112.0 L1270 112.0 L1275 112.0 L1280 111.8 L1285 111.6 L1290 111.3 L1295 111.0 L1300 110.5 L1305 110.0 L1310 109.4 L1315 108.8 L1320 108.1 L1325 107.3 L1330 106.5 L1335 105.7 L1340 104.8 L1345 103.8 L1350 102.8 L1355 101.8 L1360 100.8 L1365 99.7 L1370 98.7 L1375 97.6 L1380 96.6 L1385 95.5 L1390 94.5 L1395 93.5 L1400 92.5 L1405 91.5 L1410 90.6 L1415 89.7 L1420 88.9 L1425 88.1 L1430 87.4 L1435 86.7 L1440 86.1 L1445 85.6 L1450 85.2 L1455 84.8 L1460 84.5 L1465 84.2 L1470 84.1 L1475 84.0 L1480 84.0 L1485 84.1 L1490 84.3 L1495 84.5 L1500 84.8 L1505 85.2 L1510 85.7 L1515 86.3 L1520 86.9 L1525 87.5 L1530 88.3 L1535 89.1 L1540 89.9 L1545 90.8 L1550 91.7 L1555 92.7 L1560 93.7 L1565 94.7 L1570 95.7 L1575 96.8 L1580 97.8 L1585 98.9 L1590 100.0 L1595 101.0 L1600 102.0 L1605 103.0 L1610 104.0 L1615 104.9 L1620 105.8 L1625 106.7 L1630 107.5 L1635 108.3 L1640 108.9 L1645 109.6 L1650 110.1 L1655 110.6 L1660 111.0 L1660 0 L0 0 Z" fill="url(#g)" fill-opacity=".45"/>
+  <path class="a" d="M0 82.0 L5 82.9 L10 83.8 L15 84.7 L20 85.6 L25 86.4 L30 87.3 L35 88.1 L40 88.8 L45 89.6 L50 90.2 L55 90.9 L60 91.5 L65 92.0 L70 92.5 L75 92.9 L80 93.2 L85 93.5 L90 93.7 L95 93.9 L100 94.0 L105 94.0 L110 93.9 L115 93.8 L120 93.6 L125 93.4 L130 93.1 L135 92.7 L140 92.2 L145 91.7 L150 91.2 L155 90.6 L160 89.9 L165 89.2 L170 88.5 L175 87.7 L180 86.9 L185 86.0 L190 85.1 L195 84.3 L200 83.4 L205 82.5 L210 81.5 L215 80.6 L220 79.7 L225 78.9 L230 78.0 L235 77.1 L240 76.3 L245 75.5 L250 74.8 L255 74.1 L260 73.4 L265 72.8 L270 72.3 L275 71.8 L280 71.3 L285 70.9 L290 70.6 L295 70.4 L300 70.2 L305 70.1 L310 70.0 L315 70.0 L320 70.1 L325 70.3 L330 70.5 L335 70.8 L340 71.1 L345 71.5 L350 72.0 L355 72.5 L360 73.1 L365 73.8 L370 74.4 L375 75.2 L380 75.9 L385 76.7 L390 77.6 L395 78.4 L400 79.3 L405 80.2 L410 81.1 L415 82.0 L420 82.9 L425 83.8 L430 84.7 L435 85.6 L440 86.4 L445 87.3 L450 88.1 L455 88.8 L460 89.6 L465 90.2 L470 90.9 L475 91.5 L480 92.0 L485 92.5 L490 92.9 L495 93.2 L500 93.5 L505 93.7 L510 93.9 L515 94.0 L520 94.0 L525 93.9 L530 93.8 L535 93.6 L540 93.4 L545 93.1 L550 92.7 L555 92.2 L560 91.7 L565 91.2 L570 90.6 L575 89.9 L580 89.2 L585 88.5 L590 87.7 L595 86.9 L600 86.0 L605 85.1 L610 84.3 L615 83.4 L620 82.5 L625 81.5 L630 80.6 L635 79.7 L640 78.9 L645 78.0 L650 77.1 L655 76.3 L660 75.5 L665 74.8 L670 74.1 L675 73.4 L680 72.8 L685 72.3 L690 71.8 L695 71.3 L700 70.9 L705 70.6 L710 70.4 L715 70.2 L720 70.1 L725 70.0 L730 70.0 L735 70.1 L740 70.3 L745 70.5 L750 70.8 L755 71.1 L760 71.5 L765 72.0 L770 72.5 L775 73.1 L780 73.8 L785 74.4 L790 75.2 L795 75.9 L800 76.7 L805 77.6 L810 78.4 L815 79.3 L820 80.2 L825 81.1 L830 82.0 L835 82.9 L840 83.8 L845 84.7 L850 85.6 L855 86.4 L860 87.3 L865 88.1 L870 88.8 L875 89.6 L880 90.2 L885 90.9 L890 91.5 L895 92.0 L900 92.5 L905 92.9 L910 93.2 L915 93.5 L920 93.7 L925 93.9 L930 94.0 L935 94.0 L940 93.9 L945 93.8 L950 93.6 L955 93.4 L960 93.1 L965 92.7 L970 92.2 L975 91.7 L980 91.2 L985 90.6 L990 89.9 L995 89.2 L1000 88.5 L1005 87.7 L1010 86.9 L1015 86.0 L1020 85.1 L1025 84.3 L1030 83.4 L1035 82.5 L1040 81.5 L1045 80.6 L1050 79.7 L1055 78.9 L1060 78.0 L1065 77.1 L1070 76.3 L1075 75.5 L1080 74.8 L1085 74.1 L1090 73.4 L1095 72.8 L1100 72.3 L1105 71.8 L1110 71.3 L1115 70.9 L1120 70.6 L1125 70.4 L1130 70.2 L1135 70.1 L1140 70.0 L1145 70.0 L1150 70.1 L1155 70.3 L1160 70.5 L1165 70.8 L1170 71.1 L1175 71.5 L1180 72.0 L1185 72.5 L1190 73.1 L1195 73.8 L1200 74.4 L1205 75.2 L1210 75.9 L1215 76.7 L1220 77.6 L1225 78.4 L1230 79.3 L1235 80.2 L1240 81.1 L1245 82.0 L1250 82.9 L1255 83.8 L1260 84.7 L1265 85.6 L1270 86.4 L1275 87.3 L1280 88.1 L1285 88.8 L1290 89.6 L1295 90.2 L1300 90.9 L1305 91.5 L1310 92.0 L1315 92.5 L1320 92.9 L1325 93.2 L1330 93.5 L1335 93.7 L1340 93.9 L1345 94.0 L1350 94.0 L1355 93.9 L1360 93.8 L1365 93.6 L1370 93.4 L1375 93.1 L1380 92.7 L1385 92.2 L1390 91.7 L1395 91.2 L1400 90.6 L1405 89.9 L1410 89.2 L1415 88.5 L1420 87.7 L1425 86.9 L1430 86.0 L1435 85.1 L1440 84.3 L1445 83.4 L1450 82.5 L1455 81.5 L1460 80.6 L1465 79.7 L1470 78.9 L1475 78.0 L1480 77.1 L1485 76.3 L1490 75.5 L1495 74.8 L1500 74.1 L1505 73.4 L1510 72.8 L1515 72.3 L1520 71.8 L1525 71.3 L1530 70.9 L1535 70.6 L1540 70.4 L1545 70.2 L1550 70.1 L1555 70.0 L1560 70.0 L1565 70.1 L1570 70.3 L1575 70.5 L1580 70.8 L1585 71.1 L1590 71.5 L1595 72.0 L1600 72.5 L1605 73.1 L1610 73.8 L1615 74.4 L1620 75.2 L1625 75.9 L1630 76.7 L1635 77.6 L1640 78.4 L1645 79.3 L1650 80.2 L1655 81.1 L1660 82.0 L1660 0 L0 0 Z" fill="url(#g)"/>
 </svg>
